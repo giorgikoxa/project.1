@@ -1,0 +1,374 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+main{
+    max-width: 100%;
+    display: flex;
+    flex-direction: column;
+    
+}
+.firstSection{
+    padding: 90px;
+    height: 100vh;
+    background-color: white;
+}
+.firstSection .top {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 150px;
+   
+   
+    h2{
+        color: #B197FC;
+        position: relative;
+        animation: taso 4s infinite;
+    }
+    h1{
+        
+        font-size: 3.5vw;
+        position: relative;
+    animation: middle 1s;
+    }
+}
+.bottom{
+    height: 100%;
+    display: grid;
+     grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+    grid-auto-rows: 250px;
+    gap: 40px;
+    
+}
+.bottom .box1{
+    background-color: #EBFAFF;
+    grid-row:span 2;
+    position: relative;
+    animation: left 0.6s;
+    box-shadow: 0 0 10px;
+    border-radius: 10px;
+}
+
+.bottom .box2{
+    background-color: #EBFAFF;
+    grid-row:span 2;
+    position: relative;
+    animation: middle 0.8s;
+    box-shadow: 0 0 10px;
+    border-radius: 10px;
+    
+}
+.bottom .box3{
+    background-color: #EBFAFF;
+    grid-row:span 2;
+    position: relative;
+    animation: right 0.6s;
+    transition: 2s;
+    box-shadow: 0 0 10px;
+    border-radius: 10px;
+}
+.bottom .card1 {
+    grid-row: 2;
+    height: 370px;
+    padding: 30px;
+
+    h5 {
+        font-size: 1vw;
+        font-weight: 100;
+
+        span {
+            font-size: 5vw;
+            font-weight: 200;
+        }
+    }
+
+    p {
+        padding-top: 50px;
+        font-size: 0.8vw;
+        font-weight: 100;
+    }
+
+    button {
+        margin-top: 40px;
+        width: 150px;
+        height: 45px;
+        border-radius: 5px;
+        background-color: #1059A2;
+        border: none;
+        color: white;
+        cursor: pointer;
+    }
+     button:hover{
+    background-color: #2f7bc7;
+    transform: scale(1.05);
+    transition: 0.5s;
+   }
+    ul{
+        list-style: none;
+        padding-top: 60px;
+       font-size: 0.8vw;
+    }
+    a{
+        color: white;
+        text-decoration: none;
+    }
+}
+.bottom .card2 {
+    grid-row: 2;
+    height: 370px;
+    padding: 30px;
+
+    h5 {
+        font-size: 1vw;
+        font-weight: 100;
+
+        span {
+            font-size: 5vw;
+            font-weight: 200;
+        }
+    }
+
+    p {
+        padding-top: 30px;
+        font-size: 0.8vw;
+        font-weight: 100;
+    }
+
+    button {
+        margin-top: 40px;
+        width: 150px;
+        height: 45px;
+        border-radius: 5px;
+        background-color: #1059A2;
+        border: none;
+        color: white;
+        cursor: pointer;
+    }
+     button:hover{
+    background-color: #2f7bc7;
+    transform: scale(1.05);
+    transition: 0.5s;
+   }
+     ul{
+        list-style: none;
+        padding-top: 60px;
+       font-size: 0.8vw;
+    }
+    a{
+        color: white;
+        text-decoration: none;
+    }
+}
+.bottom .card3 {
+    grid-row: 2;
+    height: 370px;
+    padding: 30px;
+
+    h5 {
+        font-size: 1vw;
+        font-weight: 100;
+
+        span {
+            font-size: 5vw;
+            font-weight: 200;
+        }
+    }
+
+    p {
+        padding-top: 30px;
+        font-size: 0.8vw;
+        font-weight: 100;
+    }
+
+    button {
+        margin-top: 40px;
+        width: 150px;
+        height: 45px;
+        border-radius: 5px;
+        background-color: #1059A2;
+        border: none;
+        color: white;
+        cursor: pointer;
+    }
+     button:hover{
+    background-color: #2f7bc7;
+    transform: scale(1.05);
+    transition: 0.5s;
+   }
+     ul{
+        list-style: none;
+        padding-top: 60px;
+       font-size: 0.8vw;
+    }
+    a{
+        color: white;
+        text-decoration: none;
+    }
+}
+.secondSection{
+height: 90vh;
+width: 100%;
+padding: 30px;
+background-color: #EBFAFF;
+}
+.secondSection .top{
+    height: 100px;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+     h1{
+        font-size: 3.4vw;
+     }
+}
+.secondSection .bottom{
+    height: 500px;
+    padding-top: 100px;
+    display: flex;
+    justify-content: center;
+    display: grid;
+     grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+     grid-auto-rows: 350px;
+     gap: 10px;
+     /* padding-top: 100px; */
+}
+.secondSection .bottom .box{
+    text-align: center;
+   padding: 30px;
+   border-radius: 10px;
+   border: 3px solid rgb(194, 194, 194);
+   box-shadow: 0 0 20px rgb(255, 255, 255);
+   background-color: white;
+   h2{
+    color: #fdfdfd;
+    font-size: 3vw;
+    text-shadow: 0 0 9px black;
+   }
+   i{
+    padding-bottom: 20px;
+    text-shadow: 0 3px 5px black;
+   }
+
+   
+   }
+.thirdSection{
+    height: 80vh;
+width: 100%;
+padding: 30px;
+}
+.thirdSection .top{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    h1{
+        font-size: 3vw;
+    }
+    h3{
+        font-size: 2.5vw;
+        
+    }
+}
+.thirdSection .bottom{
+    margin: 100px;
+ display: grid;
+ grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+ grid-auto-rows: 250px;
+ gap: 20px;
+  
+}
+.thirdSection .bottom .box{
+    align-items: center;
+     display: flex;
+   padding: 30px;
+   border-radius: 10px;
+   border: 3px solid rgb(255, 255, 255);
+   box-shadow: 0 0 15px rgb(47, 126, 174);
+   background-color: rgb(184, 221, 249);
+   gap: 20px;
+     h2{
+    color: #2c7ac7;
+    font-size: 3vw;
+    text-shadow: 0 0 7px rgb(255, 255, 255);
+   }
+   i{
+    
+    text-shadow: 0 0 10px rgb(255, 255, 255);
+   }
+}
+
+@keyframes left {
+    0%{
+        left: -100%;
+    }
+    100%{
+        left: 0;
+    }
+    
+}
+@keyframes right {
+    0%{
+        right: -100%;
+    }
+    100%{
+        right: 0;
+    }
+    
+}
+@keyframes middle {
+    0%{
+        opacity: -1;
+        top: -100%;
+    }
+    100%{
+        opacity: 2;
+        top: 0;
+    }
+    
+}
+@keyframes taso {
+    0%{
+        left: -100%;
+    }
+    100%{
+        left: 100%;
+    }
+    
+}
+@media (width < 1200px) {
+.firstSection{
+    height: 100%;
+    flex-direction: column;
+
+
+}
+.firstSection .bottom {
+    height: 100%;
+     h2{
+        font-size: 1.7vw;
+    }
+    h5{
+        font-size: 2vw;
+        span{
+            font-size: 5vw;
+        }
+    }
+    p{
+        font-size: 1.1vw;
+    }
+    strong{
+font-size: 1vw;
+    }
+    button{
+        width: 16vw;
+        height: 4vw;
+        font-size: 1.6vw;
+    }
+}
+
+}
