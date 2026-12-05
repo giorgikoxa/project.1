@@ -76,10 +76,11 @@ padding-bottom: 100px;
 .price .left1{
     
     img{
-        width: 80px;
-        height: 40px;
+        width: 90px;
+        height: 80px;
         border-radius: 8px;
         padding-right: 20px;
+        object-fit: cover;
     }
 }
 .price .right1{
@@ -108,4 +109,76 @@ align-items: center;
 justify-content: end;
 padding: 20px;
 padding-right: 450px;
+}
+@media (width < 1200px){
+    .firstSection{
+        height: auto;
+        min-height: 90vh;
+       
+    }
+   .firstSection .cont{
+    flex-direction:column;
+    width: 100%;
+    height: auto;
+   }
+   .firstSection .top{
+    h1{
+        padding-left: 0;
+        text-align: center;
+        font-size: 2vw;
+    }
+    
+   }
+   .firstSection .cont .left{
+    width: 100%;
+    padding: 0;
+    height: auto;
+    min-height: 320px;
+    justify-content: center;    
+   }
+   .firstSection .cont .right{
+    width: 100%;
+    height: auto;
+    
+    h2{
+        font-size: 4vw;
+    }
+    h4, h3{
+        display: flex;
+        justify-content: space-between;
+    }
+    h4 span, h3 span{
+        padding-left: 0;
+    }
+    
+   }
+   .firstSection .cont .right .price{
+    align-items: center;
+    
+   }
+   .firstSection .cont .right .price .right1{
+    h3{
+        font-size: 4vw;
+       
+    }
+    span{
+        padding-left: 20px;
+        font-size: 2.5vw;
+    }
+    p{
+        font-size: 2vw;
+    }
+   }
+   .firstSection .cont .right .price .left1{
+    height: 100%;
+    img{
+        width: 150px;
+        height: 150px;
+    }
+   }
+   .firstSection .bottom{
+    height: auto;
+    justify-content: center;
+    padding-right: 20px;
+   }
 }
