@@ -353,6 +353,7 @@ cursor: pointer;
     width: 100%;
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+    
     gap: 80px;
     padding: 20px;
     box-sizing: border-box;
@@ -363,7 +364,7 @@ cursor: pointer;
 .bottom .card3 {
      box-shadow: 0 0 10px;
     border-radius: 10px;
-    height: 370px;
+    height:400px;
     background-color: white;
     padding: 30px;
 h2{
