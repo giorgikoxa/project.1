@@ -2,12 +2,11 @@
     padding: 0;
     margin: 0;
     box-sizing: border-box;
+    font-family: forAll;
 }
-body{
-    font-family: "forAll";
-}
+
 @font-face {
-    font-family: "forAll";
+    font-family: forAll ;
     src: url("./fonts/Felipa-Regular.ttf");
 }
 nav {
