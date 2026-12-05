@@ -242,11 +242,12 @@ nav .fa-bars {
 
 
 .sevenSection {
+    
     display: flex;
     flex-direction: column;
     padding: 70px;
     background-color: #1059A2;
-    height: 650px;
+    height: 70vh;
     color: white;
 
     a {
@@ -275,8 +276,10 @@ nav .fa-bars {
 
     }
     hr{
-        margin-bottom: 170px;
+        margin-top: 30px;
+        margin-bottom: 30px;
     }
+    
 }
 .sevenSection .top{
     display: flex;
@@ -289,7 +292,7 @@ nav .fa-bars {
 .sevenSection .bottom {
     display: flex;
     gap: 50px;
-    padding-bottom: 70px;
+    
 }
 
 .bottom .line1 {
@@ -350,26 +353,32 @@ nav .fa-bars {
     }
 
     .sevenSection{
-        
-height: 100%;
-padding: 30px;
+        height: auto;
+        min-height: 0;
+        padding: 30px;
     }
     .sevenSection .bottom{
         display: grid;
-        grid-template-columns: 1fr 1fr;
-        grid-auto-rows: 400px;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-auto-rows: auto;
+        gap: 24px;
+        padding-bottom: 24px;
 
         ul{
-            font-size: 3vw;
+            font-size: clamp(14px, 1.5vw, 18px);
             li{
-                line-height: 90px;
+                line-height: 1.6;
             }
         }
         
         p{
-            line-height: 40px;
-            font-size: 3vw;
+            line-height: 1.5;
+            font-size: clamp(14px, 1.5vw, 18px);
+            overflow-wrap: anywhere;
         }
+    }
+    .sevenSection hr{
+        margin-bottom: 24px;
     }
     .sevenSection .top{
         width: 100%;
@@ -400,6 +409,15 @@ padding: 30px;
         input{
             font-size: 4vw;
         }
+    }
+}
+
+@media (width < 600px) {
+    .sevenSection .bottom{
+        grid-template-columns: minmax(0, 1fr);
+    }
+    .sevenSection .bottom .line2{
+        width: auto;
     }
 }
 
