@@ -255,6 +255,7 @@ background-color: #EBFAFF;
    i{
     padding-bottom: 20px;
     text-shadow: 0 3px 5px black;
+    font-size: 4vw;
    }
 
    
@@ -303,7 +304,7 @@ padding: 30px;
     text-shadow: 0 0 7px rgb(255, 255, 255);
    }
    i{
-    
+      font-size: 6vw;
     text-shadow: 0 0 10px rgb(255, 255, 255);
    }
 }
@@ -404,24 +405,28 @@ font-size: 1vw;
         height: auto;
         min-height: 100px;
         text-align: center;
+        h1{
+            font-size: 5vw;
+        }
     }
-    .secondSection .top h1{
-        font-size: clamp(24px, 4vw, 36px);
-    }
+    
     .secondSection .bottom{
         height: auto;
         padding-top: 30px;
         grid-template-columns: repeat(2, minmax(0, 1fr));
         grid-auto-rows: minmax(220px, auto);
         gap: 16px;
+        justify-content: center;
+        align-items: center;
+        
     }
     .secondSection .bottom .box{
-        min-width: 0;
+        
         padding: 20px;
+        justify-content: center;
+        align-items: center;
     }
-    .secondSection .bottom .box h2{
-        font-size: clamp(18px, 3vw, 26px);
-    }
+    
     .thirdSection{
         height: auto;
         min-height: 80vh;
@@ -429,13 +434,14 @@ font-size: 1vw;
     }
     .thirdSection .top{
         text-align: center;
+        h1{
+            font-size: 4vw;
+        }
+        h3{
+            font-size: 2.7vw;
+        }
     }
-    .thirdSection .top h1{
-        font-size: clamp(24px, 4vw, 36px);
-    }
-    .thirdSection .top h3{
-        font-size: clamp(16px, 2.7vw, 24px);
-    }
+
     .thirdSection .bottom{
         margin: 30px 0 0;
         grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -551,12 +557,43 @@ font-size: 2.1vw;
 }
 .secondSection .bottom,
 .thirdSection .bottom{
-    grid-template-columns: minmax(0, 1fr);
+    grid-template-columns: minmax(0 , 1fr);
 }
 .secondSection .bottom .box{
-    min-height: 200px;
+    height: 200px;
+    h2{
+        font-size: 6vw;
+    }
+    i{
+        font-size: 7vw;
+    }
 }
 .thirdSection .bottom .box{
-    min-height: 180px;
+    height: 180px;
+    
+     h2{
+        font-size: 6vw;
+        padding-left: 100px;
+    }
+    i{
+        font-size: 10vw;
+        padding-left: 50px;
+    }
+}
+.secondSection .top{
+  
+    h1{
+        font-size: 6vw;
+    }
+}
+.thirdSection .top{
+  
+    h1{
+        font-size: 6vw;
+    }
+    h3{
+        font-size: 4vw;
+    }
+
 }
 }
