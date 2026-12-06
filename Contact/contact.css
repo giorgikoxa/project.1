@@ -12,15 +12,17 @@ main {
 }
 .firstSection{
     display: flex;
-    height: auto;
+    
     min-height: 100vh;
 background-color: #EBFAFF;
+padding: 20px;
+
 }
 .firstSection .left{
     width: 60%;
     height: auto;
     min-height: 80vh;
-    padding-top: 70px;
+    /* padding-top: 70px; */
     padding-left: 50px;
     position: relative;
     animation: marcxena 0.5s;
@@ -45,11 +47,15 @@ background-color: #EBFAFF;
 }
 .firstSection .right{
     width: 50%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
     
 }
 .firstSection form{
-    height: 100%;
-     padding-top: 70px;
+    
+     /* padding-top: 70px; */
     padding-left: 30px;
     padding-right: 30px;
     display: grid;
@@ -84,6 +90,7 @@ background-color: #EBFAFF;
         border-bottom: 1px solid grey;
         width: 675px;
         height: 100px;
+       outline: none;
       }
 }
 .right .first{
@@ -124,11 +131,12 @@ background-color: #EBFAFF;
     }
     textarea{
         width: 100%;
+        
     }
     button{
         
         width: 100%;
-        margin-top: 15px;
+        /* margin-top: 15px; */
         height: 50px;
         background-color: #1059A2;
         color: white;
@@ -207,6 +215,17 @@ background-color: #EBFAFF;
 .firstSection .left{
     width: 100%;
     height: auto;
+    h1{
+        font-size: 2vw;
+    }
+    p{
+        font-size: 2.5vw;
+    }
+    ul{
+        li{
+            font-size: 2.5vw;
+        }
+    }
 }
 .firstSection .left .cardHolder{
     grid-auto-rows: 150px;
@@ -229,19 +248,22 @@ grid-row: 2;
 .firstSection .right{
     width: 100%;
 height: 100%;
+    padding-bottom: 50px;
     
 }
 
 .firstSection .right form{
     min-height: 100vh;
-    
+    padding-left: 50px;
+    h1{
+        font-size: 2vw;
+    }
     input{
         width: 100%;
         
     }
     button{
         font-size: 2vw;
-        
     }
     label{
         font-size: 1.5vw;
@@ -282,8 +304,13 @@ grid-column: 1;
 grid-row: 3;
 
 }
+.firstSection .right{
+    width: 100%;
+    height: auto;
+    padding-bottom: 50px;
+}
     .firstSection .right form{
-    min-height: 100vh;
+    height: auto;
     h1{
         font-size: 4vw;
     }
