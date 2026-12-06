@@ -10,7 +10,8 @@ main{
     
 }
 .firstSection{
-    height: calc(100vh - 80px);
+    height: auto;
+    min-height: calc(100vh - 80px);
     width: 100%;
 }
 .firstSection .top{
@@ -24,7 +25,8 @@ main{
     display: flex;
 }
 .cont .left{
-    height: 640px;
+    height: auto;
+    min-height: 640px;
     width: 50%;
     border-bottom: 1px solid black;
     border-top: 1px solid black;
@@ -41,7 +43,8 @@ main{
     }
 }
 .cont .right{
-    height: 640px;
+    height: auto;
+    min-height: 640px;
     width: 50%;
     border-bottom: 1px solid black;
     border-top: 1px solid black;

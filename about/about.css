@@ -11,7 +11,8 @@ main{
 }
 .firstSection{
     background-color: white;
-    height: 135vh;
+    height: auto;
+    min-height: 135vh;
     width: 100%;
     
     padding-top: 100px;
@@ -20,7 +21,7 @@ main{
     
 }
 .firstSection .cont{
-  height: 100%;
+  height: auto;
    
    display: grid;
    grid-template-columns: 1fr 1fr;
@@ -51,7 +52,8 @@ main{
     grid-row: span 3;
 }
 .secondSection{
-height: 80vh;
+height: auto;
+min-height: 80vh;
 width: 100%;
 padding: 30px;
 background-color: #456790;
@@ -106,7 +108,8 @@ background-color: #456790;
    
    }
 .fourthSection{
-    height: 80vh;
+    height: auto;
+    min-height: 80vh;
 width: 100%;
 padding: 30px;
 }
@@ -187,7 +190,7 @@ font-size: 2vw;
 @media (width < 1200px) {
 .firstSection{
     flex-direction: column;
-    height: 100%;
+    height: auto;
    padding: 30px;
 }
 .firstSection .cont{
@@ -219,7 +222,7 @@ font-size: 4vw;
     
 }
 .secondSection{
-    height: 100%;
+    height: auto;
 }
 .secondSection .top{
     h1{
@@ -228,7 +231,7 @@ font-size: 4vw;
 }
 .secondSection .bottom{
     width: 100%;
-    height: 100%;
+    height: auto;
 }
 .secondSection .bottom .box{
     height: 100%;
@@ -244,7 +247,7 @@ font-size: 4vw;
 
 }
 .fourthSection{
-    height: 100%;
+    height: auto;
 }
 
 

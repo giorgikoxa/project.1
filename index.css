@@ -7,7 +7,7 @@
 .firstSection {
 
 width: 100%;
-    height:100vh ;
+    height: max(100vh, 640px);
     display: flex;
     align-items: center;
     justify-content: center;
@@ -109,12 +109,13 @@ main {
 
 }
 .secondSection{
-    height: 90vh;
+    height: auto;
+    min-height: 90vh;
     width: 100%;
 }
 .secondSection .about {
     max-width: 100%;
-    height: 100%;
+    height: auto;
     background-color: #EBFAFF;
     padding: 85px;
 
@@ -151,32 +152,34 @@ grid-auto-rows: 200px;
 
 .thirdSection {
     width: 100%;
-    height: 100vh;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-position: relative;
+    height: auto;
+    min-height: max(100vh, calc(33vw + 180px), 600px);
+    display: grid;
+    align-items: center;
+    justify-items: start;
+    position: relative;
 
 }
 .thirdSection video{
+    position: absolute;
+    inset: 0;
     width: 100%;
-    height: auto;
-   
-    video{
-        
-       width: 100%;
-    }
+    height: 100%;
+    object-fit: cover;
+    z-index: 0;
 }
 
 .thirdSection .cardd {
     box-shadow: 0 0 10px;
     border-radius: 10px;
-   position: absolute;
+   position: relative;
+    z-index: 1;
     padding: 50px;
     width: 32vw;
-    height: 33vw;
+    height: auto;
+    min-height: 33vw;
     background-color: white;
-   transform: translate(20% , 0);
+   margin-left: 6.4vw;
    h2{
     padding-bottom: 15px;
    }
@@ -214,7 +217,8 @@ position: relative;
 
 
 .fourthSection {
-    height: 140vh;
+    height: auto;
+    min-height: 140vh;
     width: 100%;
     background-color: white;
     padding: 100px;
@@ -328,6 +332,7 @@ cursor: pointer;
 }
 
 .fiveSection {
+    height: auto;
     min-height: 700px;
     width: 100%;
     background-color: #1059A2;
@@ -355,6 +360,7 @@ cursor: pointer;
     grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
     
     gap: 80px;
+    grid-auto-rows: minmax(400px, auto);
     padding: 20px;
     box-sizing: border-box;
     
@@ -364,7 +370,8 @@ cursor: pointer;
 .bottom .card3 {
      box-shadow: 0 0 10px;
     border-radius: 10px;
-    height:400px;
+    min-height: 400px;
+    height: auto;
     background-color: white;
     padding: 30px;
 h2{
@@ -410,7 +417,8 @@ h2{
 
 .sixSection {
     display: flex;
-    height: 900px;
+    height: auto;
+    min-height: 900px;
     background-color: white;
 
 
@@ -487,7 +495,7 @@ h2{
  .firstSection {
         flex-direction: column;
 width: 100%;
-height: 150vh;
+height: max(150vh, 900px);
     }
 
     .firstSection .left {
@@ -541,17 +549,17 @@ padding: 40px;
         img {
             width: 40vw;
             height: 60%;
-            transform: translate(30% , -38%);
+            transform: translate(30% , -60%);
             z-index: 0;
         }
     }
     .secondSection{
-        height: 100%;
+        height: auto;
     }
 .secondSection .about{
     flex-direction: column;
     width: 100%;
-    height: 100%;
+    height: auto;
     
 padding: 25px;
     p{
@@ -577,11 +585,9 @@ padding: 25px;
 }
 .thirdSection{
     width: 100%;
-    height: 65vh;
-    min-height: 360px;
-    max-height: 560px;
-    flex-direction: column;
-    justify-content: center;
+    height: auto;
+    min-height: max(65vh, 450px);
+    justify-items: center;
 }
 .thirdSection video{
     width: 100%;
@@ -590,10 +596,7 @@ padding: 25px;
     object-fit: cover;
 }
 .thirdSection .cardd{
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
+    position: relative;
     width: 85%;
     max-width: 520px;
     height: auto;
@@ -621,7 +624,7 @@ padding: 25px;
 .fourthSection{
     flex-direction: column;
     width: 100%;
-    height: 100%;
+    height: auto;
     padding: 20px;
 }
 .fourthSection .top{
@@ -696,7 +699,8 @@ width: 100%;
 }
 
 .fiveSection .bottom .card3{
-    height: 100%;
+    height: auto;
+    min-height: 400px;
     width: 100%;
     h2{
         font-size: 2.2vw;
@@ -723,7 +727,8 @@ font-size: 1vw;
 .sixSection{
     flex-direction: column;
     width: 100%;
-    height: 100%;
+    height: auto;
+    min-height: 0;
 }
 .sixSection .left{
     width: 100%;

@@ -10,7 +10,8 @@ main{
     
 }
 .firstSection{
-    height: 160vh;
+    height: auto;
+    min-height: 160vh;
     width: 49%;
     padding-left: 70px;
     padding-top: 80px;

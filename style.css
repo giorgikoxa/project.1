@@ -247,7 +247,9 @@ nav .fa-bars {
     flex-direction: column;
     padding: 70px;
     background-color: #1059A2;
-    height: 70vh;
+    height: auto;
+    min-height: 640px;
+    width: 100%;
     color: white;
 
     a {
@@ -353,16 +355,15 @@ nav .fa-bars {
     }
 
     .sevenSection{
-        height: auto;
-        min-height: 0;
-        padding: 30px;
+        
+height: auto;
+padding: 30px;
     }
     .sevenSection .bottom{
         display: grid;
         grid-template-columns: repeat(2, minmax(0, 1fr));
         grid-auto-rows: auto;
         gap: 24px;
-        padding-bottom: 24px;
 
         ul{
             font-size: clamp(14px, 1.5vw, 18px);
@@ -412,7 +413,7 @@ nav .fa-bars {
     }
 }
 
-@media (width < 600px) {
+@media (max-width: 600px) {
     .sevenSection .bottom{
         grid-template-columns: minmax(0, 1fr);
     }
