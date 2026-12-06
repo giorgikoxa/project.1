@@ -43,3 +43,21 @@ main{
         left: 0;
     }
 }
+@media (width < 1200px) {
+    .firstSection{
+        width: 100%;
+       height: auto;
+       
+padding-left: 20px;
+       h1{
+        font-size: 6vw;
+       
+    }
+    h3{
+        font-size: 3.2vw;
+    }
+    p{
+        font-size: 2.5vw;
+    }
+    }
+}
