@@ -11,12 +11,14 @@
     font-style: normal;
     font-weight: 400;
 }
+
 @font-face {
     font-family: "Falipa";
     src: url("./fonts/StardosStencil-Regular.ttf") format("truetype");
-    
-    
+
+
 }
+
 nav .left h1 a,
 .sevenSection .top h1 a {
     font-family: "Felipa", Arial, Helvetica, sans-serif;
@@ -43,15 +45,16 @@ nav .left {
 
     display: flex;
 
-    
+
 
     h1 {
         color: #5a84d7;
         font-weight: 200;
-a{
-    color: #5a84d7;
-    text-decoration: none;
-}
+
+        a {
+            color: #5a84d7;
+            text-decoration: none;
+        }
     }
 }
 
@@ -84,54 +87,60 @@ nav .right {
         color: white;
         cursor: pointer;
         transition: 0.5s;
-        a{
+
+        a {
             color: white;
             text-decoration: none;
         }
     }
-     button:hover{
-    background-color: #2f7bc7;
-    transform: scale(1.05);
-    transition: 0.5s;
-   }
+
+    button:hover {
+        background-color: #2f7bc7;
+        transform: scale(1.05);
+        transition: 0.5s;
+    }
 
     h3 {
         font-weight: 200;
-        
+
     }
 
     .fa-circle-user {
         cursor: pointer;
         font-size: 36px;
     }
-    
+
 
     .fa-bars {
-display: none;
+        display: none;
         cursor: pointer;
-        
+
     }
 }
-.mobile1{
+
+.mobile1 {
     width: 100%;
-height: 100%;
-display: flex;
-flex-direction: column;
-justify-content: center;
-align-items: center;
-padding: 10px;
-position: fixed;
-top: -100%;
-transition: 0.5s;
-background: rgba(0, 0, 0, 0.3);
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    position: fixed;
+    top: -100%;
+    transition: 0.5s;
+    background: rgba(0, 0, 0, 0.3);
     backdrop-filter: blur(8px);
-z-index: 2;
-.fa-x{
-    cursor: pointer;
-    font-size: 3vw;
+    z-index: 2;
+
+    .fa-x {
+        cursor: pointer;
+        font-size: 3vw;
+        text-shadow: 0 0 3px black;
+    }
 }
-}
-.mobile1 .card1{
+
+.mobile1 .card1 {
     width: 500px;
     height: 400px;
     background-color: white;
@@ -139,33 +148,38 @@ z-index: 2;
     padding: 30px;
     border: 3.5px solid lightblue;
 }
-.mobile1 .card1 .top{
+
+.mobile1 .card1 .top {
     display: flex;
-    
+
     align-items: center;
     justify-content: space-between;
-    h1{
+
+    h1 {
         font-size: 2.4vw;
         color: lightblue;
         text-shadow: 3px 0 5px black;
     }
+
     padding-bottom: 40px;
 }
-.mobile1 .card1 form{
-    
-    input{
+
+.mobile1 .card1 form {
+
+    input {
         width: 100%;
         height: 50px;
         margin-bottom: 35px;
         border-radius: 50px;
-        border: none ;
+        border: none;
         background-color: rgb(173, 217, 233);
         box-shadow: 0 0 10px rgb(69, 142, 186);
         padding: 13px;
         font-size: 1.3vw;
         text-shadow: 0 0 10px rgb(255, 255, 255);
     }
-    button{
+
+    button {
         width: 100%;
         height: 50px;
         border-radius: 50px;
@@ -173,64 +187,75 @@ z-index: 2;
         box-shadow: 0 0 10px rgb(25, 104, 154);
         border: none;
         color: white;
-         text-shadow: 0 0 10px rgb(239, 239, 239);
-         font-size: 1.3vw;
-         cursor: pointer;
+        text-shadow: 0 0 10px rgb(239, 239, 239);
+        font-size: 1.3vw;
+        cursor: pointer;
     }
 }
-.mobile{
-width: 100%;
-height: 50%;
-text-align: center;
-padding: 10px;
-position: absolute;
-top: -80%;
-transition: 1s;
-background-color: white;
-z-index: 1;
-border-bottom: 2px solid #5a84d7;
-ul{
-    list-style: none;
-    padding-top: 40px;
-    padding-bottom: 40px;
-    li{
-        padding: 10px;
+
+.mobile {
+    width: 100%;
+    height: 50%;
+    text-align: center;
+    padding: 10px;
+    position: absolute;
+    top: -80%;
+    transition: 1s;
+    background-color: white;
+    z-index: 1;
+    border-bottom: 2px solid #5a84d7;
+
+    ul {
+        list-style: none;
+        padding-top: 40px;
+        padding-bottom: 40px;
+
+        li {
+            padding: 10px;
+        }
+
+        a {
+
+            text-decoration: none;
+            color: black;
+        }
     }
-    a{
-        
-        text-decoration: none;
-        color: black;
+    
+
+    a {
+        button {
+            cursor: pointer;
+            color: white;
+        height: 35px;
+        width: 80px;
+        border-radius: 15px;
+        border: none;
+        background-color: #1059A2;
+    }
     }
 }
-button{
-    height: 35px;
-    width: 80px;
-    border-radius: 10px;
-    border: none;
-    background-color: #1059A2;
-    a{
-        text-decoration: none;
-        color: white;
-    }
-}
-}
-.mobile .top2{
+
+.mobile .top2 {
     display: flex;
     text-align: center;
     align-items: center;
     justify-content: center;
     padding-top: 20px;
-    h3{
+
+    h3 {
         font-size: 15px;
     }
-    .fa-circle-user{
-    cursor: pointer;
+
+    .fa-circle-user {
+        cursor: pointer;
+    }
 }
-}
-.show{
+
+.show {
     top: 80px;
 }
-.show1{
+
+.show1 {
     top: 0;
 }
 
@@ -242,7 +267,7 @@ nav .fa-bars {
 
 
 .sevenSection {
-    
+
     display: flex;
     flex-direction: column;
     padding: 70px;
@@ -261,14 +286,15 @@ nav .fa-bars {
     h1 {
         font-size: 2.5vw;
         padding-bottom: 30px;
-        a{
+
+        a {
             text-decoration: none;
         }
     }
 
     h2 {
         font-size: 2vw;
-       
+
         padding-bottom: 30px;
     }
 
@@ -277,24 +303,26 @@ nav .fa-bars {
         font-size: 1vw;
 
     }
-    hr{
+
+    hr {
         margin-top: 30px;
         margin-bottom: 30px;
     }
-    
+
 }
-.sevenSection .top{
+
+.sevenSection .top {
     display: flex;
     flex-direction: column;
     width: 80%;
 
-   
+
 }
 
 .sevenSection .bottom {
     display: flex;
     gap: 50px;
-    
+
 }
 
 .bottom .line1 {
@@ -345,75 +373,83 @@ nav .fa-bars {
     nav .right {
         display: none;
 
-        
+
     }
-    
-    nav .left{
-        h1{
+
+    nav .left {
+        h1 {
             font-size: 6vw;
         }
     }
 
-    .sevenSection{
-        
-height: auto;
-padding: 30px;
+    .sevenSection {
+
+        height: auto;
+        padding: 30px;
     }
-    .sevenSection .bottom{
+
+    .sevenSection .bottom {
         display: grid;
         grid-template-columns: repeat(2, minmax(0, 1fr));
         grid-auto-rows: auto;
         gap: 24px;
 
-        ul{
+        ul {
             font-size: clamp(14px, 1.5vw, 18px);
-            li{
+
+            li {
                 line-height: 1.6;
             }
         }
-        
-        p{
+
+        p {
             line-height: 1.5;
             font-size: clamp(14px, 1.5vw, 18px);
             overflow-wrap: anywhere;
         }
     }
-    .sevenSection hr{
+
+    .sevenSection hr {
         margin-bottom: 24px;
     }
-    .sevenSection .top{
+
+    .sevenSection .top {
         width: 100%;
-        h1{
+
+        h1 {
             font-size: 4vw;
         }
-        h2{
-            
+
+        h2 {
+
             font-size: 3.5vw;
         }
     }
-    .mobile1{
-       width: 100%;
+
+    .mobile1 {
+        width: 100%;
     }
-    .mobile1 .card1 .top{
-        h1{
-            font-size: 3.5vw;
+
+    .mobile1 .card1 .top {
+        h1 {
+            font-size: 2.5vw;
         }
-        i .fa-bars .fa-x{
-            font-size: 5vw;
-        }
-        input{
+
+        .fa-x {
             font-size: 4vw;
         }
+
     }
-    .mobile1 .card1 form{
-    
-        input{
-            font-size: 4vw;
+
+    .mobile1 .card1 form {
+
+        input {
+            font-size: 2vw;
         }
     }
 }
 
-@media (max-width: 600px) {
+@media (width < 800px) {
     .mobile {
         left: 0;
         right: 0;
@@ -425,23 +461,46 @@ padding: 30px;
         max-width: 500px;
     }
 
-    .sevenSection .bottom{
-        grid-template-columns: minmax(0, 1fr);
+    .mobile1 .card1 .top {
+        h1 {
+            font-size: 4vw;
+        }
+
+        .fa-x {
+            font-size: 6vw;
+        }
+
     }
-    .sevenSection .bottom .line2{
-        width: auto;
+
+    .mobile1 .card1 form {
+
+        input {
+            font-size: 3.1vw;
+        }
+        button {
+            font-size: 3.5vw;
+        }
     }
+
+.sevenSection .bottom {
+    grid-template-columns: minmax(0, 1fr);
+}
+
+.sevenSection .bottom .line2 {
+    width: auto;
+}
 }
 
 @media (width > 1200px) {
 
-.mobile{
-    display: none;
-}
-.fa-bars{
-    display: none;
-    
-}
+    .mobile {
+        display: none;
+    }
 
-   
+    .fa-bars {
+        display: none;
+
+    }
+
+
 }
