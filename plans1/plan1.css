@@ -126,7 +126,7 @@ padding-right: 450px;
     h1{
         padding-left: 0;
         text-align: center;
-        font-size: 2vw;
+        font-size: 4vw;
     }
     
    }
@@ -135,13 +135,19 @@ padding-right: 450px;
     padding: 0;
     height: auto;
     min-height: 320px;
-    justify-content: center;    
+    justify-content: center;
+    i{
+        font-size: 4vw !important;
+    }
+    h1, p{
+        font-size: 4vw;
+    }    
    }
    .firstSection .cont .right{
     width: 100%;
     height: auto;
     
-    h2{
+    h2, h3, h4{
         font-size: 4vw;
     }
     h4, h3{
@@ -165,7 +171,7 @@ padding-right: 450px;
         }
     }
     p{
-        font-size: 2.5vw;
+        font-size: 4vw;
     }
    }
    .firstSection .cont .right .price .left1{
@@ -179,5 +185,8 @@ padding-right: 450px;
     height: auto;
     justify-content: center;
     padding-right: 20px;
+    p{
+        font-size: 4vw;
+    }
    }
 }
