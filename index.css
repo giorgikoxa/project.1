@@ -513,7 +513,7 @@ height: max(150vh, 900px);
         width: 100%;
         height: 70%;
 transform: translate(-50% , -50%);
-padding: 40px;
+padding:  0;
     }
 
     .middle .left1 {
@@ -729,18 +729,118 @@ font-size: 1vw;
     width: 100%;
     height: auto;
     min-height: 0;
+    
 }
 .sixSection .left{
     width: 100%;
+    padding: 20px;
 }
 .sixSection .right{
     width: 100%;
 }
-.sixSection .right img{
-    max-width: 100%;
-    height: auto;
+
+
+
+}
+@media (width < 839px){
+    .firstSection .middle{
+        flex-direction: column;
+        width: 100%;
+        height: 80%;
+        
+    }
+    .firstSection .middle .left1{
+        z-index: 1;
+        flex-direction: column;
+        
+        h1{
+            font-size: 5vw;
+        }
+        p{
+            font-size: 3.5vw;
+        }
+        a{
+            font-size: 3.5vw;
+        }
+    }
+     .middle .right1 {
+        
+        img {
+            width: 40vw;
+            height: 60%;
+            transform: translate(30% , -45%);
+            z-index: 0;
+            
+        }
+    }
+   .fourthSection .top .right{
+    button{
+        width: 40vw;
+        height: 7vw;
+        font-size: 3vw;
+    }
+    
+   }
+   .fourthSection .top .left{
+    h1{
+        font-size: 4vw;
+    }
+    p{
+        font-size: 3vw;
+    }
+   }
+   .fourthSection .cont > *{
+    h1{
+        font-size: 5vw;
+    }
+    p{
+        font-size: 2.5vw;
+    }
+    img{
+        width: 20vw;
+        height: 20vw;
+    }
+   }
+   .fiveSection .bottom .card3{
+    h2{
+        font-size: 4vw;
+    }
+    h5{
+        font-size: 3.5vw;
+        span{
+            font-size: 6vw;
+        }
+    }
+    p{
+        font-size: 2.5vw;
+    }
+    strong{
+        font-size: 2.2vw;
+    }
+    button{
+        width: 40vw;
+        height: 7vw;
+        font-size: 3vw;
+    }
 }
 
+.sixSection .left{
+    h1{
+        font-size: 4vw;
+    }
+    h4{
+        font-size: 4.5vw;
+    }
+
+    
+}
+
+.sixSection .right{
+    img{
+        width: 60vw;
+        height: auto;
+    }
+}
 }
 @media (width < 550px){
     .sixSection .left{
@@ -752,11 +852,13 @@ font-size: 1vw;
         width: 400px;
     }
 }
-
 }
+
 @media (width > 1200px){
+
     .fa.bars{
         display: none;
         
     }
 }
+
