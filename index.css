@@ -768,7 +768,7 @@ font-size: 1vw;
         img {
             width: 40vw;
             height: 60%;
-            transform: translate(30% , -45%);
+            transform: translate(30% , -65%);
             z-index: 0;
             
         }
@@ -842,7 +842,7 @@ font-size: 1vw;
     }
 }
 }
-@media (width < 550px){
+@media (width < 650px){
     .sixSection .left{
     width: 100%;
 }
@@ -852,6 +852,16 @@ font-size: 1vw;
         width: 400px;
     }
 }
+.firstSection .middle .right1 {
+        
+        img {
+            width: 50vw;
+            height: 60%;
+            transform: translate(25% , -45%);
+            z-index: 0;
+            
+        }
+    }
 }
 
 @media (width > 1200px){
