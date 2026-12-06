@@ -736,6 +736,22 @@ font-size: 1vw;
 .sixSection .right{
     width: 100%;
 }
+.sixSection .right img{
+    max-width: 100%;
+    height: auto;
+}
+
+}
+@media (width < 550px){
+    .sixSection .left{
+    width: 100%;
+}
+.sixSection .right{
+    width: 100%;
+    img{
+        width: 400px;
+    }
+}
 
 }
 @media (width > 1200px){

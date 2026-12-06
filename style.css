@@ -414,6 +414,17 @@ padding: 30px;
 }
 
 @media (max-width: 600px) {
+    .mobile {
+        left: 0;
+        right: 0;
+        width: auto;
+    }
+
+    .mobile1 .card1 {
+        width: 100%;
+        max-width: 500px;
+    }
+
     .sevenSection .bottom{
         grid-template-columns: minmax(0, 1fr);
     }
