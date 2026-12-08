@@ -45,12 +45,12 @@ width: 100%;
     transform: translate(-50%, -50%);
     background-color: white;
     display: flex;
-
+animation: rame 1s forwards;
     align-items: center;
-    animation: rame 1s forwards;
     transition: 0.6s;
 
 }
+
 
 .middle .left1 {
     justify-content: center;
@@ -180,6 +180,7 @@ grid-auto-rows: 200px;
     min-height: 33vw;
     background-color: white;
    margin-left: 6.4vw;
+   transition: 0.6s;
    h2{
     padding-bottom: 15px;
    }
@@ -208,6 +209,10 @@ grid-auto-rows: 200px;
     transform: scale(1.05);
     transition: 0.5s;
    }
+}
+.thirdSection .cardd:hover{
+    transform: scale(1.1);
+    transition: 0.6s;
 }
 
 
@@ -374,6 +379,7 @@ cursor: pointer;
     height: auto;
     background-color: white;
     padding: 30px;
+     transition: 0.6s;
 h2{
     font-size: 1.7vw;
 }
@@ -413,6 +419,10 @@ h2{
     transform: scale(1.05);
     transition: 0.5s;
    }
+}
+.bottom .card3:hover{
+    transform: scale(1.1);
+    transition: 0.6s;
 }
 
 .sixSection {

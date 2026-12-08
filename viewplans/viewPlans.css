@@ -51,6 +51,19 @@ main{
     animation: left 0.6s;
     box-shadow: 0 0 10px;
     border-radius: 10px;
+    transition: 0.6s;
+}
+.bottom .box1:hover{
+    transform: scale(1.1);
+    transition: 0.6s;
+}
+.bottom .box2:hover{
+    transform: scale(1.1);
+    transition: 0.6s;
+}
+.bottom .box3:hover{
+    transform: scale(1.1);
+    transition: 0.6s;
 }
 
 .bottom .box2{
@@ -60,6 +73,7 @@ main{
     animation: middle 0.8s;
     box-shadow: 0 0 10px;
     border-radius: 10px;
+    transition: 0.6s;
     
 }
 .bottom .box3{
@@ -70,6 +84,7 @@ main{
     transition: 2s;
     box-shadow: 0 0 10px;
     border-radius: 10px;
+    transition: 0.6s;
 }
 .bottom .card1 {
     grid-row: 2;
@@ -247,6 +262,7 @@ background-color: #EBFAFF;
    border: 3px solid rgb(194, 194, 194);
    box-shadow: 0 0 20px rgb(255, 255, 255);
    background-color: white;
+   transition: 0.6s;
    h2{
     color: #fdfdfd;
     font-size: 3vw;
@@ -259,6 +275,10 @@ background-color: #EBFAFF;
    }
 
    
+   }
+   .secondSection .bottom .box:hover{
+    transform: scale(1.04);
+    transition: 0.6s;
    }
 .thirdSection{
     height: auto;
@@ -298,6 +318,7 @@ padding: 30px;
    box-shadow: 0 0 15px rgb(47, 126, 174);
    background-color: rgb(184, 221, 249);
    gap: 20px;
+   transition: 0.6s;
      h2{
     color: #2c7ac7;
     font-size: 3vw;
@@ -308,7 +329,10 @@ padding: 30px;
     text-shadow: 0 0 10px rgb(255, 255, 255);
    }
 }
-
+ .thirdSection .bottom .box:hover{
+    transform: scale(1.06);
+    transition: 0.6s;
+   }
 @keyframes left {
     0%{
         left: -100%;

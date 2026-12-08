@@ -1,8 +1,9 @@
-*{
+* {
     padding: 0;
     margin: 0;
     box-sizing: border-box;
 }
+
 main {
 
     max-width: 100%;
@@ -10,30 +11,35 @@ main {
     flex-direction: column;
 
 }
-.firstSection{
+
+.firstSection {
     width: 100%;
-    height: 150vh;
-    
-   
+    min-height: 100vh;
+    height: auto;
+
     padding: 40px;
-    
+
 }
-.firstSection .top{
+
+.firstSection .top {
     display: flex;
 }
-.firstSection .top .left{
+
+.firstSection .top .left {
     width: 50%;
     height: 150px;
     display: flex;
     flex-direction: column;
     justify-content: center;
     border-right: 2px solid #1059A2;
-    h1{
+
+    h1 {
         font-size: 2.5vw;
-        
+
     }
 }
-.firstSection .top .right{
+
+.firstSection .top .right {
     padding: 35px;
     width: 50%;
     height: 150px;
@@ -41,11 +47,13 @@ main {
     flex-direction: column;
     justify-content: center;
 }
-.firstSection .bottom{
-   width: 100%;
-   padding-top: 40px;
+
+.firstSection .bottom {
+    width: 100%;
+    padding-top: 40px;
 }
-.firstSection .contt{
+
+.firstSection .contt {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(min(100%, 480px), 1fr));
     gap: 30px;
@@ -60,36 +68,496 @@ main {
     border-radius: 15px;
     overflow: hidden;
     transition: 0.5s;
-     box-shadow: 0 0 10px black;
-    img{
+    box-shadow: 0 0 10px black;
+
+    img {
         width: 100%;
         height: 300px;
         object-fit: cover;
     }
-    
+
 }
-.firstSection .cards:hover{
+
+.firstSection .cards:hover {
     transform: scale(1.050);
     transition: 0.6s;
 }
-.firstSection .bottom .cards .top1{
+
+.firstSection .bottom .cards .top1 {
     padding: 15px;
-    h3{
+
+    h3 {
         padding-bottom: 8px;
         font-size: 1.6vw;
     }
-    p{
+
+    p {
         padding-bottom: 20px;
         font-size: 1vw;
     }
 }
-.firstSection .bottom .cards .explore{
+
+.firstSection .bottom .cards .explore {
     display: flex;
     justify-content: space-between;
     padding-inline: 15px;
     align-items: center;
-     a{
+
+    a {
         text-decoration: none;
         color: white;
-     }
+    }
+}
+
+.secondSection {
+    min-height: 70vh;
+    height: auto;
+    width: 100%;
+}
+
+.secondSection .top {
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+
+    h1 {
+        font-size: 3vw;
+    }
+}
+
+.secondSection .bottom {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 380px), 1fr));
+    gap: 30px;
+    padding: 40px;
+
+}
+
+.secondSection .bottom .card {
+    min-height: 300px;
+    width: 100%;
+    padding: 20px;
+    height: 280px;
+    border-radius: 15px;
+    background-color: white;
+    box-shadow: 0 0 5px black;
+    color: #1059A2;
+    transition: 0.6s;
+
+    h3 {
+        font-size: 1.6vw;
+        padding-bottom: 10px;
+    }
+
+    p {
+        font-size: 1.2vw;
+    }
+}
+
+.secondSection .bottom .card:hover {
+    transform: scale(1.1);
+    transition: 0.6s;
+}
+
+.thirdSection1 {
+    min-height: 125vh;
+    height: auto;
+}
+
+.thirdSection1 .top {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+
+    h1 {
+        font-size: 3vw;
+    }
+}
+
+.thirdSection {
+    margin: 50px auto;
+    width: 100%;
+    display: flex;
+    overflow-x: auto;
+}
+
+.thirdSection::-webkit-scrollbar {
+    display: none;
+}
+
+.thirdSection .cont {
+    display: flex;
+    gap: 10px;
+    animation: spin 8s infinite linear;
+    padding-right: 10px;
+}
+
+.thirdSection .cont .box {
+
+    width: 430px;
+    height: 350px;
+    padding: 1em;
+    background-color: #1059A2;
+    font-size: 2vw;
+    border-radius: 10px;
+    color: white;
+    text-shadow: 0 0 3px black;
+    align-items: center;
+
+    p {
+        font-size: 1.2vw;
+    }
+
+    h2 {
+        color: white;
+    }
+}
+
+
+.thirdSection1 .thirdSection .cont .box .profile {
+    padding-top: 50px;
+    display: flex;
+    justify-content: space-between;
+
+    img {
+        width: 60px;
+        height: 60px;
+        border: 2px solid white;
+        border-radius: 50%;
+    }
+
+    h3 {
+        font-size: 1.2vw;
+    }
+
+    h5 {
+        font-size: 1vw;
+    }
+
+}
+
+.fourthSection {
+    margin: 50px auto;
+
+    width: 100%;
+
+    display: flex;
+    overflow-x: auto;
+}
+
+.fourthSection::-webkit-scrollbar {
+    display: none;
+}
+
+.fourthSection .cont {
+    display: flex;
+    gap: 10px;
+    animation: spin1 8s infinite linear;
+    padding-right: 10px;
+}
+
+.fourthSection .cont .box {
+
+    width: 430px;
+    height: 350px;
+    padding: 1em;
+    background-color: #1059A2;
+
+    font-size: 2vw;
+    border-radius: 10px;
+    color: white;
+    text-shadow: 0 0 3px black;
+    align-items: center;
+
+    p {
+        font-size: 1.2vw;
+    }
+
+    h2 {
+        color: white;
+    }
+}
+
+.thirdSection1 .fourthSection .cont .box .profile {
+    padding-top: 50px;
+    display: flex;
+    justify-content: space-between;
+
+    img {
+        width: 60px;
+        height: 60px;
+        border: 2px solid white;
+        border-radius: 50%;
+    }
+
+    h3 {
+        font-size: 1.2vw;
+    }
+
+    h5 {
+        font-size: 1vw;
+    }
+
+}
+
+@keyframes spin1 {
+    0% {
+        transform: translate(-100%);
+    }
+
+    100% {
+        transform: translate(0);
+    }
+}
+
+@keyframes spin {
+    0% {
+        transform: translate(0);
+    }
+
+    100% {
+        transform: translate(-100%);
+    }
+
+}
+
+@media (max-width: 1200px) {
+    .firstSection {
+        padding: 32px;
+    }
+
+    .firstSection .contt {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 24px;
+    }
+
+    .firstSection .bottom .cards {
+        height: auto;
+        min-height: 0;
+    }
+
+    .firstSection .bottom .cards img {
+        height: clamp(220px, 25vw, 300px);
+    }
+
+    .firstSection .bottom .cards .top1 h3 {
+        font-size: clamp(1.125rem, 1.8vw, 1.375rem);
+    }
+
+    .firstSection .bottom .cards .top1 p {
+        font-size: clamp(1rem, 1.25vw, 1.125rem);
+        line-height: 1.5;
+    }
+
+    .secondSection .bottom {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 24px;
+        padding: 32px;
+    }
+
+    .secondSection .bottom .card {
+        height: auto;
+        min-height: 260px;
+    }
+
+    .secondSection .bottom .card h3 {
+        font-size: clamp(1.25rem, 1.8vw, 1.5rem);
+    }
+
+    .secondSection .bottom .card p {
+        font-size: clamp(1rem, 1.3vw, 1.125rem);
+        line-height: 1.5;
+    }
+
+    .thirdSection .cont .box,
+    .fourthSection .cont .box {
+        width: 380px;
+        height: auto;
+        min-height: 320px;
+        font-size: 1rem;
+    }
+
+    .thirdSection .cont .box p,
+    .fourthSection .cont .box p {
+        font-size: clamp(1rem, 1.3vw, 1.125rem);
+        line-height: 1.5;
+    }
+
+    .thirdSection1 .thirdSection .cont .box .profile h3,
+    .thirdSection1 .fourthSection .cont .box .profile h3 {
+        font-size: clamp(1rem, 1.2vw, 1.125rem);
+    }
+
+    .thirdSection1 .thirdSection .cont .box .profile h5,
+    .thirdSection1 .fourthSection .cont .box .profile h5 {
+        font-size: clamp(0.875rem, 1vw, 1rem);
+    }
+}
+
+@media (max-width: 900px) {
+    .firstSection {
+        padding: 28px 24px;
+    }
+
+    .firstSection .top {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .firstSection .top .left {
+        width: 100%;
+        height: auto;
+        min-height: 0;
+        padding-bottom: 18px;
+        border-right: 0;
+        border-bottom: 2px solid #1059A2;
+    }
+
+    .firstSection .top .left h1 {
+        font-size: clamp(2rem, 5vw, 2.75rem);
+    }
+
+    .firstSection .top .right {
+        width: 100%;
+        height: auto;
+        padding: 0;
+    }
+
+    .firstSection .top .right p {
+        font-size: 1rem;
+        line-height: 1.6;
+    }
+
+    .firstSection .contt {
+        grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr));
+        gap: 20px;
+    }
+
+    .firstSection .bottom .cards img {
+        height: clamp(210px, 30vw, 260px);
+    }
+
+    .secondSection .top h1 {
+        font-size: clamp(1.75rem, 4.5vw, 2.25rem);
+    }
+
+    .secondSection .bottom {
+        gap: 20px;
+        padding: 24px;
+    }
+
+    .secondSection .bottom .card {
+        min-height: 240px;
+        padding: 18px;
+    }
+
+    .thirdSection1 .top h1 {
+        font-size: clamp(1.75rem, 4vw, 2.5rem);
+    }
+
+    .thirdSection,
+    .fourthSection {
+        margin: 36px auto;
+    }
+
+    .thirdSection .cont .box,
+    .fourthSection .cont .box {
+        width: 350px;
+        min-height: 320px;
+    }
+}
+
+@media (max-width: 600px) {
+    .firstSection {
+        padding: 24px 18px;
+    }
+
+    .firstSection .top .left h1 {
+        font-size: clamp(1.75rem, 7vw, 2.25rem);
+    }
+
+    .firstSection .contt {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 18px;
+    }
+
+    .firstSection .bottom .cards img {
+        height: 210px;
+    }
+
+    .firstSection .bottom .cards .top1 h3 {
+        font-size: 1.25rem;
+    }
+
+    .firstSection .bottom .cards .top1 p {
+        font-size: 1rem;
+    }
+
+    .firstSection .bottom .cards .explore {
+        padding-bottom: 16px;
+    }
+
+    .secondSection .top h1 {
+        font-size: clamp(1.5rem, 6vw, 2rem);
+    }
+
+    .secondSection .bottom {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 16px;
+        padding: 18px;
+    }
+
+    .secondSection .bottom .card {
+        min-height: 0;
+        padding: 18px;
+    }
+
+    .secondSection .bottom .card h3 {
+        font-size: 1.25rem;
+    }
+
+    .secondSection .bottom .card p {
+        font-size: 1rem;
+    }
+
+    .thirdSection1 .top {
+        padding: 0 16px;
+    }
+
+    .thirdSection1 .top h1 {
+        font-size: clamp(1.5rem, 6vw, 2rem);
+    }
+
+    .thirdSection,
+    .fourthSection {
+        margin: 28px auto;
+    }
+
+    .thirdSection .cont .box,
+    .fourthSection .cont .box {
+        width: min(350px, calc(100vw - 36px));
+        min-height: 300px;
+        padding: 20px;
+    }
+
+    .thirdSection1 .thirdSection .cont .box .profile,
+    .thirdSection1 .fourthSection .cont .box .profile {
+        align-items: center;
+        gap: 12px;
+        padding-top: 28px;
+    }
+
+    .thirdSection1 .thirdSection .cont .box .profile h3,
+    .thirdSection1 .fourthSection .cont .box .profile h3 {
+        font-size: 1rem;
+    }
+
+    .thirdSection1 .thirdSection .cont .box .profile h5,
+    .thirdSection1 .fourthSection .cont .box .profile h5 {
+        font-size: 0.875rem;
+    }
 }
