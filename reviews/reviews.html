@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css"
+        integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="reviews.css">
+    <link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+    <nav>
+        <div class="left">
+            <h1><a href="/index.html">Verdia<span>Pure</span></a></h1>
+        </div>
+        <div class="right">
+            <ul>
+                <li><a href="/index.html">Home</a></li>
+                <li><a href="/about/about.html">About</a></li>
+                <li><a href="/services/service.html">Service</a></li>
+                <li><a href="/Contact/contact.html">Contact</a></li>
+                <li><a href="/reviews/reviews.html">Review</a></li>
+            </ul>
+            <a href="/viewplans/viewPlans.html"><button>ViewPlans</button></a>
+
+            <i onclick="mobile1.classList.add('show1')" class="fa-solid fa-circle-user"
+                style="color: hsl(220, 49%, 41%);"></i>
+        </div>
+        <i onclick="mobile.classList.toggle('show')" class="fa-solid fa-bars"
+            style="color: hsl(220, 49%, 41%); font-size: 5vw;"></i>
+    </nav>
+    <div class="mobile1" id="mobile1">
+        <div class="card1">
+            <div class="top">
+                <h1>Login form</h1>
+                <i onclick="mobile1.classList.remove('show1')" class="fa-solid fa-x" style="color: lightblue;"></i>
+            </div>
+            <form>
+                <div class="cardBox1">
+                    <input type="text" placeholder="Enter email" required>
+                </div>
+                <div class="cardBox2">
+                    <input type="text" placeholder="Enter password" required>
+                    <button type="submit">Submit</button>
+                </div>
+
+            </form>
+        </div>
+    </div>
+    <div class="mobile" id="mobile">
+        <div class="top2">
+            <i onclick="mobile1.classList.toggle('show1')" class="fa-solid fa-circle-user"
+                style="color: hsl(220, 49%, 41%); font-size: 25px;"></i>
+
+        </div>
+
+        <ul>
+            <li><a href="/index.html">Home</a></li>
+            <li><a href="/about/about.html">About</a></li>
+            <li><a href="/services/service.html">Service</a></li>
+            <li><a href="/Contact/contact.html">Contact</a></li>
+            <li><a href="/reviews/reviews.html">Review</a></li>
+        </ul>
+        <a href="/viewplans/viewPlans.html"><button>ViewPlans</button></a>
+
+
+    </div>
+    <main>
+        <section class="firstSection">
+            <div class="left">
+                <h4>Customer Reviews</h4>
+                <h1>Our Happy Clients</h1>
+                <h3>Real people. Real results.</h3>
+            </div>
+            <div class="right">
+                <img src="/assets/carpet.jpg" alt="">
+            </div>
+        </section>
+        <section class="secondSection">
+            <div class="box">
+                <h1>4.9/5</h1>
+                <div class="stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                </div>
+                <h4>Based on 2,500+Reviews</h4>
+            </div>
+            <div class="box">
+                <h1>98%</h1>
+                <h4>Customers
+                    <br>
+                    recommend us
+                </h4>
+            </div>
+            <div class="box">
+                <h1>10K+</h1>
+                <h4>Happy
+                    <br>
+                    homes
+                </h4>
+            </div>
+            <div class="box">
+                <h1>5+</h1>
+                <h4>Years of
+                    <br>
+                    trusted service
+                </h4>
+            </div>
+        </section>
+        <section class="thirdSection">
+            <div class="top">
+                <h1>What Our Clients Say</h1>
+                <h4>Dont just take our word for it.</h4>
+            </div>
+            <div class="bottom">
+                <div class="box">
+                    <div class="left">
+                        <img src="/assets/1.3.avif" alt="">
+                    </div>
+                    <div class="right">
+                        <div class="top">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <h3>Verdia did a amazing job! My home has never been cleaner.</h3>
+                        <h4>Sarah K.</h4>
+                    </div>
+                </div>
+                <div class="box">
+                    <div class="left">
+                        <img src="/assets/1.1.avif" alt="">
+                    </div>
+                    <div class="right">
+                        <div class="top">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <h3>Verdia did a amazing job! My home has never been cleaner.</h3>
+                        <h4>David K.</h4>
+                    </div>
+                </div>
+                <div class="box">
+                    <div class="left">
+                        <img src="/assets/1.4.avif" alt="">
+                    </div>
+                    <div class="right">
+                        <div class="top">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <h3>Verdia did a amazing job! My home has never been cleaner.</h3>
+                        <h4>Emily K.</h4>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="fourthSection">
+            <div class="top">
+                <h1>Before & After Gallery</h1>
+                <h4>See the difference we make.</h4>
+            </div>
+            <div class="bottom">
+                <div class="box">
+                    <div class="left">
+                        <img src="/assets/dirty couch.webp" alt="">
+                    </div>
+                    <div class="right">
+                       <img src="/assets/couch1212.jpg" alt="">
+                    </div>
+                </div>
+                <div class="box">
+                    <div class="left">
+                        <img src="/assets/dirty sink.webp" alt="">
+                    </div>
+                    <div class="right">
+                       <img src="/assets/sink.webp" alt="">
+                    </div>
+                </div>
+                <div class="box">
+                    <div class="left">
+                        <img src="/assets/dirty stove.webp" alt="">
+                    </div>
+                    <div class="right">
+                       <img src="/assets/stove.avif" alt="">
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="sevenSection">
+            <div class="top">
+                <h1><a href="">Verdia<span>Pure</span></a></h1>
+                <h2>Experience meticulous, plant-based cleaning solutions designed to nurture your sanctuary and the
+                    planet.</h2>
+            </div>
+            <div class="bottom">
+                <div class="line1">
+                    <ul>
+                        <li><a href="/index.html">Home</a></li>
+                        <li><a href="/about/about.html">About</a></li>
+                        <li><a href="/Contact/contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="line2">
+                    <p>Connect</p>
+                    <p>123-456-7890info@mysite.com</p>
+                    <p>500 Terry Francine St. San Francisco, CA 94158</p>
+                </div>
+                <div class="line3">
+                    <p>Social Media</p>
+                    <ul>
+                        <li><a href="https://www.facebook.com/wix" target="_blank">Facebook</a></li>
+                        <li><a href="https://www.instagram.com/wix" target="_blank">Instagram</a></li>
+                    </ul>
+                </div>
+                <div class="line4">
+                    <p>Privacy Policy</p>
+                    <ul>
+                        <li><a href="/acessebility/acessebility.html">Accessibility Statement</a></li>
+                        <li><a href="/privacy/privacy.html">Privacy Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <hr>
+            <p>© 2035 Veridia Pure. Powered and secured by <a href="https://www.wix.com" target="_blank">Wix</a></p>
+        </section>
+    </main>
+</body>
+
+</html>
