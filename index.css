@@ -853,23 +853,50 @@ font-size: 1vw;
 }
 }
 @media (width < 650px){
-    .sixSection .left{
-    width: 100%;
-}
-.sixSection .right{
-    width: 100%;
-    img{
-        width: 400px;
+    .firstSection {
+        overflow: hidden;
     }
-}
-.firstSection .middle .right1 {
-        
+
+    .fourthSection .cont {
+        padding: 20px;
+    }
+
+    .fiveSection {
+        padding: 24px 16px;
+    }
+
+    .fiveSection .bottom {
+        gap: 16px;
+        padding: 0;
+    }
+
+    .fiveSection .bottom .card3 {
+        min-width: 0;
+        padding: 20px;
+    }
+
+    .sixSection .left{
+        width: 100%;
+    }
+
+    .sixSection .right {
+        width: 100%;
+
         img {
-            width: 50vw;
+            width: 100%;
+            max-width: 100%;
+            height: auto;
+            object-fit: cover;
+        }
+    }
+
+    .firstSection .middle .right1 {
+        img {
+            width: min(50vw, 180px);
+            max-width: 100%;
             height: 60%;
-            transform: translate(25% , -45%);
+            transform: translate(25%, -45%);
             z-index: 0;
-            
         }
     }
 }
