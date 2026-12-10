@@ -67,7 +67,7 @@ nav .left {
 }
 
 nav .right {
-    max-width: 610px;
+    max-width: 660px;
     display: flex;
     align-items: center;
     gap: 40px;
@@ -116,6 +116,9 @@ nav .right {
     .fa-circle-user {
         cursor: pointer;
         font-size: 36px;
+        display: inline-flex;
+        flex: 0 0 36px;
+        justify-content: center;
     }
 
 
@@ -139,7 +142,7 @@ nav .right {
     transition: 0.5s;
     background: rgba(0, 0, 0, 0.3);
     backdrop-filter: blur(8px);
-    z-index: 2;
+    z-index: 5;
 
     .fa-x {
         cursor: pointer;
